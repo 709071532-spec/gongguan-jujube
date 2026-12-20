@@ -1,0 +1,6 @@
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.enter,.hero .wrap{animation:arrive .55s ease-out}
+@keyframes arrive{from{transform:translateY(14px);opacity:.3}to{transform:none;opacity:1}}
+.quick img{transition:transform .25s}.quick a:hover img{transform:rotate(-8deg)}
+}

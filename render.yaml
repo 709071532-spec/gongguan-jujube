@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gongguan-jujube
+    runtime: static
+    buildCommand: echo "Static site ready"
+    staticPublishPath: .
