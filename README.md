@@ -16,8 +16,9 @@ Gongguan Jujube Discovery 面向學生、親子與旅人。以棗紅、田野綠
 首次建立公開庫可執行 `gh repo create gongguan-jujube --public --source=. --remote=origin --push`。已有空庫時改用 `git remote add origin <儲存庫網址>` 和 `git push -u origin main`。日後以 git add、git commit、git push 更新。
 Render 新增 Static Site，連接 GitHub 的 main，根目錄留空，Build Command 為 `echo "Static site ready"`，Publish Directory 為 `.`，開啟 Auto Deploy（On Commit）。也可使用 render.yaml 建立 Blueprint，擇一即可。
 
-GitHub Repository 網址待確認
+GitHub Repository https://github.com/709071532-spec/gongguan-jujube
 
-Render 正式網站網址待確認
+Render 正式網站 https://gongguan-jujube.onrender.com
 
 製作團隊為公館紅棗探索專案（成員未提供），由 Codex 協作開發。參見 [資料來源](SOURCES.md) 與 [測試紀錄](TESTING.md)。
+
